@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Validate login</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>877d374e-b61d-4e22-9106-364a592f94ac</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>f9e33943-6484-4ad9-b40b-961904ba7b05</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/DDT/New Test Data</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>f9e33943-6484-4ad9-b40b-961904ba7b05</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>burl</value>
+      <variableId>7d9d5590-7b48-476b-91b1-9b4aa4503176</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>f9e33943-6484-4ad9-b40b-961904ba7b05</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>us</value>
+      <variableId>623a60b8-7621-4455-83a7-fd6a377ef8a6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>f9e33943-6484-4ad9-b40b-961904ba7b05</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>pws</value>
+      <variableId>061dab97-1e10-42cd-9c19-bd7bf8a3319d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>7d9d5590-7b48-476b-91b1-9b4aa4503176</id>
+      <masked>false</masked>
+      <name>burl</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>623a60b8-7621-4455-83a7-fd6a377ef8a6</id>
+      <masked>false</masked>
+      <name>us</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>061dab97-1e10-42cd-9c19-bd7bf8a3319d</id>
+      <masked>false</masked>
+      <name>pws</name>
+   </variable>
+</TestCaseEntity>

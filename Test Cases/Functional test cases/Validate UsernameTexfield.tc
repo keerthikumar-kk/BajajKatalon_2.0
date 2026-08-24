@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Validate UsernameTexfield</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>56fa1276-5ec5-4299-92c5-ae6c8ce7f70f</testCaseGuid>
+</TestCaseEntity>

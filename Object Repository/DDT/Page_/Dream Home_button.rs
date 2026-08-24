@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Dream Home_button</name>
+   <tag></tag>
+   <elementGuidId>dd93d8db-2f28-4363-8e44-09f69c96048a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='elementG_5']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#elementG_5</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#elementG_5</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>328b063a-c74a-490b-b228-69c4a84dd2f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>col-lg-12 col-md-12 col-sm-12 col-xs-12 noPadding boxLife goalChoice  mb-2 blue_hover_effect my-checkfield-selected</value>
+      <webElementGuid>4d556797-cf99-4750-9da5-4e57c91219bc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>goalClick(this)</value>
+      <webElementGuid>1a660d53-c0b5-4d36-9a01-76ccb340a93d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>elementG_5</value>
+      <webElementGuid>4cd35a09-1dce-4662-b0c8-0fc22e8e426b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Dream Home
+</value>
+      <webElementGuid>96a3cd77-5513-4d20-8490-b3cf56b760bc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;elementG_5&quot;)</value>
+      <webElementGuid>b78a1f9e-dd0d-479b-94c4-3cfd7f0fca6c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@id='elementG_5']</value>
+      <webElementGuid>1bcbd7ed-7864-4142-99e3-b59674438530</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='lifeGoalSect']/div[3]/div</value>
+      <webElementGuid>e34d910c-ab54-4d5e-b886-c808dba17b97</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='What is your life goal?'])[1]/following::div[2]</value>
+      <webElementGuid>0c4e7c6c-44a1-4c3f-9fba-1dc6c8618cc0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes, Grown Ups'])[1]/following::div[5]</value>
+      <webElementGuid>d0a27488-c224-4d91-9bb9-a7af872aefff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dream Car'])[1]/preceding::div[1]</value>
+      <webElementGuid>74253ff8-9773-4aef-b372-885015dd9cb4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[3]/div</value>
+      <webElementGuid>75542114-7a23-4a40-8b7a-051e902e8c72</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'elementG_5' and (text() = ' Dream Home
+' or . = ' Dream Home
+')]</value>
+      <webElementGuid>905bcb71-73f2-4962-9182-fed96c3a26f3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

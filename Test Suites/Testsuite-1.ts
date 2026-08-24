@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Testsuite-1</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient>rkeerthikumar4@gmail.com;</mailRecipient>
+   <maxConcurrentInstances>1</maxConcurrentInstances>
+   <numberOfRerun>0</numberOfRerun>
+   <orchestration>CLASSIC</orchestration>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>64d8152f-49da-471e-9f27-04c924ce9bb8</testSuiteGuid>
+   <testCaseLink>
+      <guid>1b5ac4bf-786c-44b5-9446-abce7b5996b4</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>false</isRun>
+      <testCaseId>Test Cases/Validate login</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>7d9d5590-7b48-476b-91b1-9b4aa4503176</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>623a60b8-7621-4455-83a7-fd6a377ef8a6</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>061dab97-1e10-42cd-9c19-bd7bf8a3319d</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>5e55d232-4efa-49f8-8bcf-5a5d06960b36</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>false</isRun>
+      <testCaseId>Test Cases/Functional test cases/Validate Logout</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>d2b57e13-569c-446a-86a4-a6476a979867</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Functional test cases/ValidateLogin_DDT</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>dd516cc0-d257-44c2-8d04-fb376b50ad73</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Data Driven Testing/Test data</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>dd516cc0-d257-44c2-8d04-fb376b50ad73</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>testURL</value>
+         <variableId>1bea59b1-d175-4ea5-8cdb-f6ff28be3a24</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>dd516cc0-d257-44c2-8d04-fb376b50ad73</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>b76eb7ce-41fd-4721-bc2e-fb3d533f1628</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>dd516cc0-d257-44c2-8d04-fb376b50ad73</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>12c156fb-4e21-41a5-a127-20b2cbe76594</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Dream Car button</name>
+   <tag></tag>
+   <elementGuidId>3267b068-0fb5-4606-9066-b8f69e07ed68</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#elementG_6</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='elementG_6']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#elementG_6</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>b693286a-28f5-4979-82a2-fd97645c5739</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>col-lg-12 col-md-12 col-sm-12 col-xs-12 noPadding boxLife goalChoice  mb-2</value>
+      <webElementGuid>03f994a2-2523-4fad-926e-c8b0d32211ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>goalClick(this)</value>
+      <webElementGuid>39c6ede6-c96e-4ec2-b11c-f8968feb441a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>elementG_6</value>
+      <webElementGuid>3d4b2770-f9de-4039-8cf7-43128a715194</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Dream Car
+</value>
+      <webElementGuid>97518d46-9997-4981-aa10-c3b82f91338b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;elementG_6&quot;)</value>
+      <webElementGuid>fdfcadb1-6133-4f3e-98cb-93eff94a3368</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@id='elementG_6']</value>
+      <webElementGuid>43b32075-ac11-4e98-b58a-04bd9aca1ea7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='lifeGoalSect']/div[4]/div</value>
+      <webElementGuid>e7ec4aad-ab39-4640-b979-9e360746d465</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dream Home'])[1]/following::div[2]</value>
+      <webElementGuid>98fa23b2-8dab-4fdc-bf7c-f4b7fc5fa887</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='What is your life goal?'])[1]/following::div[4]</value>
+      <webElementGuid>ab6ed47b-9228-4750-8d77-d669e3ffdd39</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Travel'])[1]/preceding::div[1]</value>
+      <webElementGuid>ac6f73d5-c131-4231-95a4-88ed83d99e18</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[4]/div</value>
+      <webElementGuid>37b6d2cc-25ce-426a-afe7-210b33ba3231</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'elementG_6' and (text() = ' Dream Car
+' or . = ' Dream Car
+')]</value>
+      <webElementGuid>070d24b3-7ebe-42e1-be06-e4a5bd1eacfa</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Select_button Goal suraksha</name>
+   <tag></tag>
+   <elementGuidId>bb044939-a6f2-4885-b57b-5f0199028e28</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[21]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.btn1.selectBtn.fl-16</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Select&quot;i] >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>ae41a369-2b84-4ded-9cab-bed0554b949a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn1 selectBtn fl-16</value>
+      <webElementGuid>c839f7de-702b-468b-8ddb-8a5088c2a869</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>SelectProduct('60298','1','P1','null','60020','0','','null');</value>
+      <webElementGuid>5a6dd085-88c2-4f06-87de-f1c216d3d1ce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>98da68b6-dbfe-430d-b8d8-76e08d09e97c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Select </value>
+      <webElementGuid>81ebfa7b-ec28-4d74-9918-423753020e2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;dvProductlist&quot;)/div[@class=&quot;col-lg-4 col-md-4 col-sm-4 col-xs-4 mb-3&quot;]/div[@class=&quot;col-lg-12 col-md-12 col-sm-12 col-xs-12 noPadding listBox listBoxhide&quot;]/div[@class=&quot;col-lg-12 col-md-12 col-sm-12 col-xs-12 noPadding&quot;]/div[@class=&quot;col-lg-12 col-md-12 col-sm-12 col-xs-12 mt-2 p-0 text-center&quot;]/div[1]/button[@class=&quot;btn1 selectBtn fl-16&quot;]</value>
+      <webElementGuid>f6441681-8534-45bc-a733-1f1de869c979</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[21]</value>
+      <webElementGuid>570b2fea-d5be-4c7d-9025-aa7dc431f353</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='dvProductlist']/div/div/div[2]/div/div/button</value>
+      <webElementGuid>6b17f145-4eb0-43dc-a177-195ed5c04471</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='View Plan Features'])[1]/following::button[1]</value>
+      <webElementGuid>feff89c4-9085-49d9-9b49-d6ffbbf3dd56</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Download Plan Brochure'])[1]/following::button[1]</value>
+      <webElementGuid>bb578a66-b9b7-4085-bec8-65a4d56dc9ed</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Guaranteed Wealth Goal'])[1]/preceding::button[1]</value>
+      <webElementGuid>79453247-6e00-40aa-bab8-80b48f05970a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='A Non linked Non Participating individual Life Insurance Savings Plan'])[1]/preceding::button[1]</value>
+      <webElementGuid>3f10e5a0-7d4a-45d6-8582-f85903860e60</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Select']/parent::*</value>
+      <webElementGuid>39b84e18-4ca2-4917-a43f-899d6f793139</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[2]/div/div/button</value>
+      <webElementGuid>46994c2a-ec81-4d7d-8086-6416778ab4f9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Select ' or . = 'Select ')]</value>
+      <webElementGuid>836b1df5-69fe-45f2-a567-dcdf63f165ac</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

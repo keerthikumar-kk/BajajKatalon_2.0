@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Click outside</name>
+   <tag></tag>
+   <elementGuidId>ce940218-1248-46b6-95ec-5a2b1701fe4d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//p[@id='annualWrd']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#annualWrd</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Five Lakh Rupee Only&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>b6628587-1f02-4ac8-b23c-6cf63b2b94d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>annualWrd</value>
+      <webElementGuid>e242e7f0-b196-4329-b51e-eea1f78ffe15</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>amount_word txtamnt col-xs-12 col-lg-12 col-md-12</value>
+      <webElementGuid>a9a06017-2aba-4dec-9e35-017d162b7476</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Five Lakh Rupee  Only</value>
+      <webElementGuid>2bd860cd-85b4-432e-aa6a-b629ce27c982</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;annualWrd&quot;)</value>
+      <webElementGuid>3ff67e84-7021-44aa-93ab-2748b452b394</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//p[@id='annualWrd']</value>
+      <webElementGuid>6db28e89-58a9-4cee-9543-4c6c021d6128</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divannIncome']/p</value>
+      <webElementGuid>161992e0-1278-49c2-bdbf-3729d9c79bc1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='What is your annual income?'])[1]/following::p[1]</value>
+      <webElementGuid>aaf7b0d2-7fe3-40d0-b90c-c8ec36384912</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Years'])[1]/following::p[2]</value>
+      <webElementGuid>a70c1de5-d1fb-40eb-a0f8-ede908e66d0e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Your existing life insurance cover?'])[1]/preceding::p[1]</value>
+      <webElementGuid>f9d4f917-39ac-48b9-b885-44435ab7e9a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Education'])[1]/preceding::p[3]</value>
+      <webElementGuid>1a2cf71f-52ad-4dca-9a0a-233616c84aae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div/div[2]/div/div[2]/p</value>
+      <webElementGuid>304d4d1d-9519-4bcf-b9d1-86d5247e5e62</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'annualWrd' and (text() = 'Five Lakh Rupee  Only' or . = 'Five Lakh Rupee  Only')]</value>
+      <webElementGuid>7cf2689d-c67b-4ed9-8841-9ad6287331fc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Youth button</name>
+   <tag></tag>
+   <elementGuidId>bb9fdabb-f12a-471e-b1a1-3dac55204283</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#rptlifeStage_1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='rptlifeStage_1']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#rptlifeStage_1</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>fea010b1-29dd-471d-978c-fccab9ac0e27</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>col-lg-12 col-md-12 col-sm-12 col-xs-12 noPadding boxLife lifeChoice lStageIcon</value>
+      <webElementGuid>646cac43-9a52-4701-8b51-b54641289e0d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>rptlifeStage_1</value>
+      <webElementGuid>be209c0f-fbb0-49e0-916b-eb724c1d5301</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>selectlStage(this)</value>
+      <webElementGuid>6634eef4-8bd8-43ac-a9c4-7fc6be537db7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                    
+                                    Youth
+                                </value>
+      <webElementGuid>40932b91-d7e3-45f1-8853-2f8a2b3a9276</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;rptlifeStage_1&quot;)</value>
+      <webElementGuid>8cc5e931-4441-4075-b2aa-71e8b51f2c7d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@id='rptlifeStage_1']</value>
+      <webElementGuid>fa61d631-934f-4c23-9c19-0cca177871b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divLifeStage']/div[3]/div/div</value>
+      <webElementGuid>9db2c67e-f7f3-4ac5-9449-8bfb9f85a559</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='What stage of life are you in?'])[1]/following::div[3]</value>
+      <webElementGuid>71e72890-99dd-4408-9eca-5dc8ec921fb8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='KYC Flag'])[1]/following::div[7]</value>
+      <webElementGuid>250546bd-e8fa-4d2a-ae3a-668a8879e862</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Married'])[1]/preceding::div[1]</value>
+      <webElementGuid>870dc8b2-e0db-4d14-a10a-f0ef44301f8d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div[3]/div/div</value>
+      <webElementGuid>01bbd942-a144-43ca-b81b-86c3390bd67c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'rptlifeStage_1' and (text() = '
+                                    
+                                    Youth
+                                ' or . = '
+                                    
+                                    Youth
+                                ')]</value>
+      <webElementGuid>07eecf1b-90eb-43f2-ab9d-2020cf1835b6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

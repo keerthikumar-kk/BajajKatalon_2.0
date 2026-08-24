@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Logout</name>
+   <tag></tag>
+   <elementGuidId>54568b03-81c4-45a5-941e-8c9f3c7d0d3a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'Logout' or . = 'Logout')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.group\/menu-item:nth-child(3) button.ring-sidebar-ring.rounded-md.\[\&amp;\>span\:last-child\]\:truncate.peer\/menu-button.text-left.transition-\[width\,height\,padding\][data-size=&quot;default&quot;][data-sidebar=&quot;menu-button&quot;][data-slot=&quot;sidebar-menu-button&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' group/menu-item ') and (position() = 3)]//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' ring-sidebar-ring ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-md ') and (contains(concat(' ', normalize-space(@class), ' '), ' [&amp;>span:last-child]:truncate ')) and contains(concat(' ', normalize-space(@class), ' '), ' peer/menu-button ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-[width,height,padding] ') and (@data-size = 'default') and (@data-sidebar = 'menu-button') and (@data-slot = 'sidebar-menu-button')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Logout&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>1ff72b0c-545f-4580-abf7-1279bedb9f28</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-slot</name>
+      <type>Main</type>
+      <value>sidebar-menu-button</value>
+      <webElementGuid>e889b96f-7476-4dc6-aff1-d29e27b97353</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-sidebar</name>
+      <type>Main</type>
+      <value>menu-button</value>
+      <webElementGuid>a78cce53-3646-41c7-b192-7b9c16861a19</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-size</name>
+      <type>Main</type>
+      <value>default</value>
+      <webElementGuid>19d5956e-d9c4-458c-93c3-c7653c180602</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-active</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>595d1364-9e5f-4d06-88cd-f27a6d3f9b5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>peer/menu-button w-full gap-2 overflow-hidden rounded-md text-left outline-hidden ring-sidebar-ring transition-[width,height,padding] focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 group-has-data-[sidebar=menu-action]/menu-item:pr-8 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:bg-sidebar-accent data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! [&amp;>span:last-child]:truncate [&amp;>svg]:size-4 [&amp;>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground h-8 text-sm p-5 flex items-center border-2 border-[#FF0000]</value>
+      <webElementGuid>70621733-c448-4b32-a592-c8110c15b36d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Logout</value>
+      <webElementGuid>bc0dfada-99ae-4712-a0ca-10e1d44f4cbe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ee0de6d400b7f578df8510ae71bd91b0</value>
+      <webElementGuid>8f5d0163-de91-4ca3-b194-bc591fd56572</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' group/menu-item ') and (position() = 3)]//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' ring-sidebar-ring ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-md ') and (contains(concat(' ', normalize-space(@class), ' '), ' [&amp;>span:last-child]:truncate ')) and contains(concat(' ', normalize-space(@class), ' '), ' peer/menu-button ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-[width,height,padding] ') and (@data-size = 'default') and (@data-sidebar = 'menu-button') and (@data-slot = 'sidebar-menu-button')]</value>
+      <webElementGuid>b57b41a3-828f-4115-9809-5b4c629071d1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' group/menu-item ') and (position() = 3)]//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' ring-sidebar-ring ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-md ') and (contains(concat(' ', normalize-space(@class), ' '), ' [&amp;>span:last-child]:truncate ')) and contains(concat(' ', normalize-space(@class), ' '), ' peer/menu-button ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-[width,height,padding] ') and (@data-size = 'default') and (@data-sidebar = 'menu-button') and (@data-slot = 'sidebar-menu-button')]</value>
+      <webElementGuid>251f6a42-67bc-4e9f-a644-b44f74225a82</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[(text() = 'Logout' or . = 'Logout')]</value>
+      <webElementGuid>359c104c-02ad-4fd1-992e-d9fdd688de39</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' group/menu-item ') and (position() = 3)]//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' ring-sidebar-ring ') and contains(concat(' ', normalize-space(@class), ' '), ' rounded-md ') and (contains(concat(' ', normalize-space(@class), ' '), ' [&amp;>span:last-child]:truncate ')) and contains(concat(' ', normalize-space(@class), ' '), ' text-sm ') and contains(concat(' ', normalize-space(@class), ' '), ' peer/menu-button ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' transition-[width,height,padding] ') and (@data-size = 'default') and (@data-sidebar = 'menu-button') and (@data-slot = 'sidebar-menu-button')]</value>
+      <webElementGuid>a829c4d2-5e4a-4442-a5c2-e148c96897ec</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

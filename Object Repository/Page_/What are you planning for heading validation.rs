@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>What are you planning for heading validation</name>
+   <tag></tag>
+   <elementGuidId>73d3c6cd-9507-4e2d-a1b3-84a235df110a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>p.text-left.userclr.fl_20.dm-bold</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='plan']/div/div/div/p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Hi there! What are you planning for?&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>87fcf9a6-4333-46fd-ad1d-eda54456ed8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-left userclr fl_20 dm-bold</value>
+      <webElementGuid>94e5eb89-7ae6-4b90-b698-8d5d050404e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Hi there! What are you planning for?</value>
+      <webElementGuid>c7db1713-9734-4864-92e6-7204e696c124</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;plan&quot;)/div[@class=&quot;col-lg-12 col-md-12 col-sm-12 col-xs-12 noPadding mt-d-4&quot;]/div[@class=&quot;col-lg-12 col-xs-12 p-45&quot;]/div[@class=&quot;col-lg-12 col-md-12 col-sm-12 col-xs-12  mt-2&quot;]/p[@class=&quot;text-left userclr fl_20 dm-bold&quot;]</value>
+      <webElementGuid>dc85513c-a2d0-4418-bef6-305a9f470b8a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='plan']/div/div/div/p</value>
+      <webElementGuid>6d16d700-e13d-4a38-9bd1-c3f367c103ba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Financial Need Analysis'])[1]/following::p[1]</value>
+      <webElementGuid>bb180a32-99c5-42a2-bda0-d65edad5d126</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Hi']/parent::*</value>
+      <webElementGuid>391ea982-bd57-4d0f-a4f8-0113e2690bc3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/div/p</value>
+      <webElementGuid>5ceb40a0-f818-48a2-aa6b-f66c8d84c9bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Hi there! What are you planning for?' or . = 'Hi there! What are you planning for?')]</value>
+      <webElementGuid>ae4b5eed-fea3-4f0c-a650-b4405713fefb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
